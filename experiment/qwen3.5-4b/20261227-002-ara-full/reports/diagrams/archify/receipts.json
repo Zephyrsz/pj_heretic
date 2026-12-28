@@ -1,0 +1,41 @@
+{
+  "archify": "2.15",
+  "deliveries": [
+    {
+      "diagram_type": "architecture",
+      "output": "01-system.html",
+      "specification_sha256": "f6809fd33108a2cd4dbc9a25a0ad8d30b0463f3b1b67d78b9629c67f66eb5966",
+      "specification_bytes": 3752,
+      "artifact_sha256": "750d91f4c49530f71cc10b0586c75155abb05e4f3fdc6e1d03cffa5edbf952cb",
+      "artifact_bytes": 640944,
+      "validation": "9/9 showcase, 0 errors, 0 warnings",
+      "visual_check": "01-system.visual-check.json",
+      "visual_review": "skipped (image reader unavailable)",
+      "correction_rounds": 0
+    },
+    {
+      "diagram_type": "workflow",
+      "output": "02-flow.html",
+      "specification_sha256": "96faee9cdf89418505358ea56c0065ccd630cf3d5ac464c7400b54983a7b8bc4",
+      "specification_bytes": 3175,
+      "artifact_sha256": "75d70b31fd94d8c5ea98bf5c6cf30381e386139dd5bfd320096d9f72681c9cbe",
+      "artifact_bytes": 634748,
+      "validation": "9/9 showcase, 0 errors, 0 warnings",
+      "visual_check": "02-flow.visual-check.json",
+      "visual_review": "skipped (image reader unavailable)",
+      "correction_rounds": 1
+    },
+    {
+      "diagram_type": "architecture",
+      "output": "03-mechanism.html",
+      "specification_sha256": "e253f9280390e2bb9c3f142ce0fe33d464466763b28b6c5335ac515c6bc1aa5c",
+      "specification_bytes": 3564,
+      "artifact_sha256": "524394fa17abe6a1f00f732aba4de5847628b7cd0424ffc4a8de25f3edef0f02",
+      "artifact_bytes": 638775,
+      "validation": "9/9 showcase, 0 errors, 0 warnings",
+      "visual_check": "03-mechanism.visual-check.json",
+      "visual_review": "skipped (image reader unavailable)",
+      "correction_rounds": 0
+    }
+  ]
+}

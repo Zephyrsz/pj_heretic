@@ -18,6 +18,3 @@ connect.cfg
 **/runtime/
 **/runs/
 **/logs/
-**/archify/*.visual-check.*
-**/archify/receipts.json
-**/archify/*.html

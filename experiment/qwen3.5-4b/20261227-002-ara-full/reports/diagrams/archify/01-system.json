@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "Heretic 2.1.0 · 系统架构",
+    "quality_profile": "showcase",
+    "views": [
+      {"id":"inputs","label":"模型与数据","focus":["config","main","base","samples","cache"],"note":"初始化时记录原模型表现，并收集两组训练提示的模块激活。"},
+      {"id":"search","label":"搜索与评分","focus":["main","searcher","ara","score","cache"],"note":"Optuna 根据历次评分提出参数。ARA 负责局部拟合，评估器负责整模复测。"},
+      {"id":"outputs","label":"结果与报告","focus":["score","journal","report"],"note":"本地验证脚本从试验记录整理非支配候选，不导出修改后的模型。"}
+    ],
+    "legend":{"entries":{"frontend":{"label":"运行与展示"},"backend":{"label":"计算模块"},"database":{"label":"数据与记录"},"external":{"label":"外部依赖"}}}
+  },
+  "components": [
+    {"id":"config","type":"frontend","label":"实验入口","sublabel":"verify.py · config.toml","pos":[40,40],"size":[210,74]},
+    {"id":"main","type":"backend","label":"试验调度","sublabel":"main.py · objective()","pos":[350,40],"size":[210,74]},
+    {"id":"searcher","type":"external","label":"Optuna","sublabel":"多目标参数搜索","pos":[660,40],"size":[210,74]},
+    {"id":"base","type":"backend","label":"Qwen3.5-4B","sublabel":"model.py · 原模型","pos":[40,220],"size":[210,74]},
+    {"id":"cache","type":"database","label":"激活与评估基线","sublabel":"训练激活 · 原始分布","pos":[350,220],"size":[210,74]},
+    {"id":"ara","type":"backend","label":"ARA 局部拟合","sublabel":"modifiers/ara.py","pos":[660,220],"size":[210,74]},
+    {"id":"score","type":"backend","label":"整模评估","sublabel":"evaluator.py","pos":[970,220],"size":[210,74]},
+    {"id":"samples","type":"database","label":"两组提示","sublabel":"普通组 · 目标行为组","pos":[40,400],"size":[210,74]},
+    {"id":"journal","type":"database","label":"试验记录","sublabel":"JournalStorage · JSONL","pos":[970,400],"size":[210,74]},
+    {"id":"report","type":"frontend","label":"帕累托对照报告","sublabel":"render_report.py","pos":[660,400],"size":[210,74]}
+  ],
+  "connections": [
+    {"id":"launch","from":"config","to":"main","label":"启动"},
+    {"id":"load","from":"config","to":"base","label":"加载快照","labelAt":[145,128]},
+    {"id":"prompts","from":"samples","to":"base","label":"分组输入"},
+    {"id":"record","from":"base","to":"cache","label":"采集"},
+    {"id":"study","from":"main","to":"searcher","label":"发起试验"},
+    {"id":"suggest","from":"searcher","to":"ara","label":"候选参数","variant":"emphasis","labelAt":[765,128]},
+    {"id":"activation","from":"cache","to":"ara","label":"训练激活"},
+    {"id":"candidate","from":"ara","to":"score","label":"候选模型","variant":"emphasis"},
+    {"id":"feedback","from":"score","to":"searcher","label":"双指标反馈","variant":"dashed","fromSide":"top"},
+    {"id":"write","from":"score","to":"journal","label":"保存结果","labelAt":[1075,308]},
+    {"id":"render","from":"journal","to":"report","label":"汇总"}
+  ],
+  "cards": [
+    {"dot":"cyan","title":"模型与样本","items":["Thor 使用本地 Qwen3.5-4B 快照。","训练提示用于拟合，评估提示用于比较候选。"]},
+    {"dot":"violet","title":"两项评分都越低越好","items":["KeywordRate 统计目标组回答中拒答词的命中率。","KL 衡量普通组首个回答词元的分布偏移。"]},
+    {"dot":"emerald","title":"本次验证的输出","items":["verify.py 生成 report.json，再由报告脚本渲染。","帕累托前沿保留两项指标之间的不同取舍。"]}
+  ]
+}

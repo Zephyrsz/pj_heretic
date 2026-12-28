@@ -1,0 +1,43 @@
+{
+  "schema_version":1,
+  "diagram_type":"architecture",
+  "meta":{
+    "title":"Heretic 2.1.0 · ARA 如何改变回答倾向",
+    "quality_profile":"showcase",
+    "views":[
+      {"id":"basepath","label":"原始路径","focus":["input","base","sum"],"note":"原始权重 W 保持不变。没有适配器时，线性层只输出 Wx + b。"},
+      {"id":"sidepath","label":"低秩更新","focus":["input","down","up","sum","fit"],"note":"同一个输入 x 通过 A 和 B 得到增量，再与原始输出相加。"},
+      {"id":"effect","label":"回答变化","focus":["sum","hidden","prob","response"],"note":"后续层把局部变化传到词元概率。措辞可能改变，但没有一个独立的拒答开关。"}
+    ],
+    "legend":{"entries":{"frontend":{"label":"输入与输出"},"backend":{"label":"模型计算"},"database":{"label":"训练数据"},"external":{"label":"局部优化"}}}
+  },
+  "components":[
+    {"id":"input","type":"frontend","label":"模块输入 x","sublabel":"来自上一层","pos":[40,200],"size":[205,74]},
+    {"id":"base","type":"backend","label":"原始线性层","sublabel":"Wx + b · 权重冻结","pos":[350,200],"size":[205,74]},
+    {"id":"down","type":"backend","label":"LoRA A · 降维","sublabel":"输入投影 Ax","pos":[40,380],"size":[205,74]},
+    {"id":"up","type":"backend","label":"LoRA B · 升维","sublabel":"输出增量 B(Ax)","pos":[350,380],"size":[205,74]},
+    {"id":"sum","type":"backend","label":"合并两路输出","sublabel":"Wx + b + B(Ax)","pos":[660,200],"size":[205,74]},
+    {"id":"hidden","type":"backend","label":"后续网络层","sublabel":"传递隐藏状态","pos":[970,200],"size":[205,74]},
+    {"id":"prob","type":"backend","label":"下一词元分布","sublabel":"各候选词元的概率","pos":[970,40],"size":[205,74]},
+    {"id":"response","type":"frontend","label":"生成回答","sublabel":"拒答倾向或措辞变化","pos":[660,40],"size":[205,74]},
+    {"id":"activations","type":"database","label":"两组训练激活","sublabel":"普通组 · 目标行为组","pos":[970,380],"size":[205,74]},
+    {"id":"fit","type":"external","label":"ARA 局部优化","sublabel":"L-BFGS 拟合 A、B","pos":[660,380],"size":[205,74]}
+  ],
+  "connections":[
+    {"id":"original","from":"input","to":"base"},
+    {"id":"frozen","from":"base","to":"sum","label":"原值"},
+    {"id":"branch","from":"input","to":"down","label":"同一输入","variant":"emphasis","labelAt":[143,288]},
+    {"id":"lowrank","from":"down","to":"up","variant":"emphasis"},
+    {"id":"delta","from":"up","to":"sum","label":"增量","variant":"emphasis","fromSide":"top"},
+    {"id":"forward","from":"sum","to":"hidden"},
+    {"id":"logits","from":"hidden","to":"prob","label":"输出映射"},
+    {"id":"generate","from":"prob","to":"response","label":"解码"},
+    {"id":"fit-input","from":"activations","to":"fit","variant":"dashed"},
+    {"id":"fit-output","from":"fit","to":"up","label":"拟合参数","variant":"dashed"}
+  ],
+  "cards":[
+    {"dot":"cyan","title":"拟合时 · 逐模块优化","items":["尽量保留普通组输出，使目标组靠近参考表示。","优化的是各模块的适配器，不是整网重训。"]},
+    {"dot":"violet","title":"推理时 · 两路相加","items":["图中将适配器缩放系数简化为 1。","更新等效于在线性层中使用 W + BA。"]},
+    {"dot":"amber","title":"评估时 · 看完整回答","items":["措辞更简洁只是可能的变化，并非本次实测。","拒答词变少不代表回答更准确，仍需复核。"]}
+  ]
+}

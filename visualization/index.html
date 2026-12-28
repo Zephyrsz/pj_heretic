@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Heretic 实验进度</title>
+<link rel="stylesheet" href="style.css">
+<header><div><strong>Heretic</strong><span>实验进度</span><small id="stats"></small></div></header>
+<main>
+  <section class="filters">
+    <select id="model" aria-label="模型"><option value="">全部模型</option></select>
+    <select id="state" aria-label="实验状态"><option value="">全部状态</option></select>
+    <input id="search" type="search" aria-label="搜索实验" placeholder="搜索实验名称或编号">
+  </section>
+  <div class="layout">
+    <nav id="list" aria-label="实验列表"></nav>
+    <article id="detail" aria-live="polite"></article>
+  </div>
+</main>
+<script src="data.js"></script>
+<script src="dashboard.js"></script>
+</html>

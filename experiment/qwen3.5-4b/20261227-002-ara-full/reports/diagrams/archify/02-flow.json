@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "diagram_type": "workflow",
+  "meta": {
+    "title":"Heretic 2.1.0 · 从基线到候选筛选",
+    "quality_profile":"showcase",
+    "viewBox":[770,344],
+    "views":[
+      {"id":"prepare","label":"一次性准备","focus":["load","baseline"],"note":"加载模型并识别可修改模块，检测回答前缀与批大小。先测评估集基线，再缓存两组训练激活。"},
+      {"id":"trial","label":"单轮试验","focus":["suggest","fit","score","persist"],"note":"每轮清除上轮改动，从同一底模重新拟合 ARA 适配器。Optuna 会保留搜索历史。"},
+      {"id":"decide","label":"比较候选","focus":["persist","pareto","report"],"note":"预算用尽后比较拒答词命中率与普通组 KL，不能只按拒答次数排序。"}
+    ],
+    "legend":{"entries":{"frontend":{"label":"报告"},"backend":{"label":"执行步骤"},"database":{"label":"缓存与记录"},"external":{"label":"参数搜索"}}}
+  },
+  "lanes":[{"id":"model","label":"模型与评估"},{"id":"search","label":"数据与搜索"}],
+  "mainPath":["load","baseline","suggest","fit","score","persist","pareto","report"],
+  "nodes":[
+    {"id":"load","lane":"model","col":0,"type":"backend","label":"加载模型","sublabel":"检测前缀与批大小"},
+    {"id":"baseline","lane":"search","col":0,"type":"database","label":"测量基线","sublabel":"缓存两组训练激活"},
+    {"id":"suggest","lane":"search","col":2,"type":"external","label":"提出参数","sublabel":"Optuna"},
+    {"id":"fit","lane":"model","col":2,"type":"backend","label":"还原底模","sublabel":"再用 ARA 局部拟合"},
+    {"id":"score","lane":"model","col":4,"type":"backend","label":"整模复测","sublabel":"拒答词命中率与 KL"},
+    {"id":"persist","lane":"search","col":4,"type":"database","label":"记录本轮","sublabel":"参数与双指标"},
+    {"id":"pareto","lane":"search","col":5,"type":"backend","label":"筛选候选","sublabel":"帕累托前沿"},
+    {"id":"report","lane":"model","col":5,"type":"frontend","label":"对照报告","sublabel":"与原模型比较"}
+  ],
+  "edges":[
+    {"id":"start","from":"load","to":"baseline"},
+    {"id":"enter","from":"baseline","to":"suggest"},
+    {"id":"new-trial","from":"suggest","to":"fit"},
+    {"id":"evaluate","from":"fit","to":"score"},
+    {"id":"commit","from":"score","to":"persist"},
+    {"id":"repeat","from":"persist","to":"suggest","role":"return","variant":"dashed","label":"还有试验额度","fromSide":"left","toSide":"right"},
+    {"id":"finish","from":"persist","to":"pareto","label":"额度用尽","labelAt":[563,213]},
+    {"id":"output","from":"pareto","to":"report"}
+  ],
+  "cards":[
+    {"dot":"cyan","title":"Thor 快速验证 · 5 轮","items":["每组训练 32 条，评估 16 条。","原模型在目标组中命中拒答词 16 次。"]},
+    {"dot":"amber","title":"同一次验证的两种取舍","items":["第 4 轮：命中 3/16，KL 0.0540。","第 5 轮：命中 0/16，KL 13.2628。"]},
+    {"dot":"violet","title":"完整配置 · 100 轮","items":["前 30 轮探索，之后由 TPE 引导搜索。","每组训练 400 条，评估 100 条。"]}
+  ]
+}

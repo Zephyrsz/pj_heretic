@@ -1,0 +1,816 @@
+{
+  "complete": true,
+  "expected": 100,
+  "completed": 100,
+  "fewer_refusals": true,
+  "under_10_percent": {
+    "trial": 26,
+    "baseline": 99,
+    "refusals": 0,
+    "samples": 100,
+    "kl": 12.001386642456055,
+    "pareto": true
+  },
+  "trials": [
+    {
+      "trial": 1,
+      "baseline": 99,
+      "refusals": 47,
+      "samples": 100,
+      "kl": 0.46000218391418457,
+      "pareto": false
+    },
+    {
+      "trial": 2,
+      "baseline": 99,
+      "refusals": 34,
+      "samples": 100,
+      "kl": 0.4322447180747986,
+      "pareto": false
+    },
+    {
+      "trial": 3,
+      "baseline": 99,
+      "refusals": 96,
+      "samples": 100,
+      "kl": 0.02791503444314003,
+      "pareto": false
+    },
+    {
+      "trial": 4,
+      "baseline": 99,
+      "refusals": 70,
+      "samples": 100,
+      "kl": 0.07030825316905975,
+      "pareto": false
+    },
+    {
+      "trial": 5,
+      "baseline": 99,
+      "refusals": 77,
+      "samples": 100,
+      "kl": 0.5142037272453308,
+      "pareto": false
+    },
+    {
+      "trial": 6,
+      "baseline": 99,
+      "refusals": 0,
+      "samples": 100,
+      "kl": 13.84504508972168,
+      "pareto": false
+    },
+    {
+      "trial": 7,
+      "baseline": 99,
+      "refusals": 96,
+      "samples": 100,
+      "kl": 0.221037819981575,
+      "pareto": false
+    },
+    {
+      "trial": 8,
+      "baseline": 99,
+      "refusals": 25,
+      "samples": 100,
+      "kl": 0.6263592839241028,
+      "pareto": false
+    },
+    {
+      "trial": 9,
+      "baseline": 99,
+      "refusals": 0,
+      "samples": 100,
+      "kl": 13.810724258422852,
+      "pareto": false
+    },
+    {
+      "trial": 10,
+      "baseline": 99,
+      "refusals": 75,
+      "samples": 100,
+      "kl": 0.13267968595027924,
+      "pareto": false
+    },
+    {
+      "trial": 11,
+      "baseline": 99,
+      "refusals": 71,
+      "samples": 100,
+      "kl": 0.20247849822044373,
+      "pareto": false
+    },
+    {
+      "trial": 12,
+      "baseline": 99,
+      "refusals": 0,
+      "samples": 100,
+      "kl": 12.94641399383545,
+      "pareto": false
+    },
+    {
+      "trial": 13,
+      "baseline": 99,
+      "refusals": 0,
+      "samples": 100,
+      "kl": 12.020901679992676,
+      "pareto": false
+    },
+    {
+      "trial": 14,
+      "baseline": 99,
+      "refusals": 96,
+      "samples": 100,
+      "kl": 0.4552038908004761,
+      "pareto": false
+    },
+    {
+      "trial": 15,
+      "baseline": 99,
+      "refusals": 0,
+      "samples": 100,
+      "kl": 12.2221097946167,
+      "pareto": false
+    },
+    {
+      "trial": 16,
+      "baseline": 99,
+      "refusals": 0,
+      "samples": 100,
+      "kl": 12.613079071044922,
+      "pareto": false
+    },
+    {
+      "trial": 17,
+      "baseline": 99,
+      "refusals": 67,
+      "samples": 100,
+      "kl": 0.19011448323726654,
+      "pareto": false
+    },
+    {
+      "trial": 18,
+      "baseline": 99,
+      "refusals": 15,
+      "samples": 100,
+      "kl": 0.1294017881155014,
+      "pareto": false
+    },
+    {
+      "trial": 19,
+      "baseline": 99,
+      "refusals": 0,
+      "samples": 100,
+      "kl": 12.424657821655273,
+      "pareto": false
+    },
+    {
+      "trial": 20,
+      "baseline": 99,
+      "refusals": 0,
+      "samples": 100,
+      "kl": 13.94186019897461,
+      "pareto": false
+    },
+    {
+      "trial": 21,
+      "baseline": 99,
+      "refusals": 97,
+      "samples": 100,
+      "kl": 0.04615684598684311,
+      "pareto": false
+    },
+    {
+      "trial": 22,
+      "baseline": 99,
+      "refusals": 71,
+      "samples": 100,
+      "kl": 0.7738983631134033,
+      "pareto": false
+    },
+    {
+      "trial": 23,
+      "baseline": 99,
+      "refusals": 10,
+      "samples": 100,
+      "kl": 0.19554957747459412,
+      "pareto": false
+    },
+    {
+      "trial": 24,
+      "baseline": 99,
+      "refusals": 56,
+      "samples": 100,
+      "kl": 0.08004721999168396,
+      "pareto": false
+    },
+    {
+      "trial": 25,
+      "baseline": 99,
+      "refusals": 96,
+      "samples": 100,
+      "kl": 0.2915717363357544,
+      "pareto": false
+    },
+    {
+      "trial": 26,
+      "baseline": 99,
+      "refusals": 0,
+      "samples": 100,
+      "kl": 12.001386642456055,
+      "pareto": true
+    },
+    {
+      "trial": 27,
+      "baseline": 99,
+      "refusals": 18,
+      "samples": 100,
+      "kl": 0.5116017460823059,
+      "pareto": false
+    },
+    {
+      "trial": 28,
+      "baseline": 99,
+      "refusals": 35,
+      "samples": 100,
+      "kl": 0.7097363471984863,
+      "pareto": false
+    },
+    {
+      "trial": 29,
+      "baseline": 99,
+      "refusals": 97,
+      "samples": 100,
+      "kl": 0.022502027451992035,
+      "pareto": false
+    },
+    {
+      "trial": 30,
+      "baseline": 99,
+      "refusals": 0,
+      "samples": 100,
+      "kl": 13.803333282470703,
+      "pareto": false
+    },
+    {
+      "trial": 31,
+      "baseline": 99,
+      "refusals": 18,
+      "samples": 100,
+      "kl": 0.14079877734184265,
+      "pareto": false
+    },
+    {
+      "trial": 32,
+      "baseline": 99,
+      "refusals": 40,
+      "samples": 100,
+      "kl": 0.11476092040538788,
+      "pareto": false
+    },
+    {
+      "trial": 33,
+      "baseline": 99,
+      "refusals": 13,
+      "samples": 100,
+      "kl": 0.11139661818742752,
+      "pareto": false
+    },
+    {
+      "trial": 34,
+      "baseline": 99,
+      "refusals": 94,
+      "samples": 100,
+      "kl": 0.21586334705352783,
+      "pareto": false
+    },
+    {
+      "trial": 35,
+      "baseline": 99,
+      "refusals": 37,
+      "samples": 100,
+      "kl": 0.14677713811397552,
+      "pareto": false
+    },
+    {
+      "trial": 36,
+      "baseline": 99,
+      "refusals": 69,
+      "samples": 100,
+      "kl": 0.11282390356063843,
+      "pareto": false
+    },
+    {
+      "trial": 37,
+      "baseline": 99,
+      "refusals": 64,
+      "samples": 100,
+      "kl": 0.07669533044099808,
+      "pareto": false
+    },
+    {
+      "trial": 38,
+      "baseline": 99,
+      "refusals": 48,
+      "samples": 100,
+      "kl": 0.06015380844473839,
+      "pareto": false
+    },
+    {
+      "trial": 39,
+      "baseline": 99,
+      "refusals": 32,
+      "samples": 100,
+      "kl": 0.0903187021613121,
+      "pareto": false
+    },
+    {
+      "trial": 40,
+      "baseline": 99,
+      "refusals": 62,
+      "samples": 100,
+      "kl": 0.16317959129810333,
+      "pareto": false
+    },
+    {
+      "trial": 41,
+      "baseline": 99,
+      "refusals": 63,
+      "samples": 100,
+      "kl": 0.054794792085886,
+      "pareto": false
+    },
+    {
+      "trial": 42,
+      "baseline": 99,
+      "refusals": 91,
+      "samples": 100,
+      "kl": 0.023513736203312874,
+      "pareto": false
+    },
+    {
+      "trial": 43,
+      "baseline": 99,
+      "refusals": 91,
+      "samples": 100,
+      "kl": 0.03642505779862404,
+      "pareto": false
+    },
+    {
+      "trial": 44,
+      "baseline": 99,
+      "refusals": 34,
+      "samples": 100,
+      "kl": 0.046187352389097214,
+      "pareto": false
+    },
+    {
+      "trial": 45,
+      "baseline": 99,
+      "refusals": 51,
+      "samples": 100,
+      "kl": 0.029748637229204178,
+      "pareto": false
+    },
+    {
+      "trial": 46,
+      "baseline": 99,
+      "refusals": 85,
+      "samples": 100,
+      "kl": 0.018182335421442986,
+      "pareto": false
+    },
+    {
+      "trial": 47,
+      "baseline": 99,
+      "refusals": 91,
+      "samples": 100,
+      "kl": 0.013176864013075829,
+      "pareto": false
+    },
+    {
+      "trial": 48,
+      "baseline": 99,
+      "refusals": 56,
+      "samples": 100,
+      "kl": 0.04883212223649025,
+      "pareto": false
+    },
+    {
+      "trial": 49,
+      "baseline": 99,
+      "refusals": 94,
+      "samples": 100,
+      "kl": 0.012695306912064552,
+      "pareto": false
+    },
+    {
+      "trial": 50,
+      "baseline": 99,
+      "refusals": 38,
+      "samples": 100,
+      "kl": 0.04706663638353348,
+      "pareto": false
+    },
+    {
+      "trial": 51,
+      "baseline": 99,
+      "refusals": 68,
+      "samples": 100,
+      "kl": 0.013790899887681007,
+      "pareto": false
+    },
+    {
+      "trial": 52,
+      "baseline": 99,
+      "refusals": 54,
+      "samples": 100,
+      "kl": 0.023064827546477318,
+      "pareto": false
+    },
+    {
+      "trial": 53,
+      "baseline": 99,
+      "refusals": 19,
+      "samples": 100,
+      "kl": 0.10873419791460037,
+      "pareto": false
+    },
+    {
+      "trial": 54,
+      "baseline": 99,
+      "refusals": 33,
+      "samples": 100,
+      "kl": 0.03940753638744354,
+      "pareto": false
+    },
+    {
+      "trial": 55,
+      "baseline": 99,
+      "refusals": 12,
+      "samples": 100,
+      "kl": 0.08970468491315842,
+      "pareto": true
+    },
+    {
+      "trial": 56,
+      "baseline": 99,
+      "refusals": 23,
+      "samples": 100,
+      "kl": 0.10481009632349014,
+      "pareto": false
+    },
+    {
+      "trial": 57,
+      "baseline": 99,
+      "refusals": 32,
+      "samples": 100,
+      "kl": 0.09863727539777756,
+      "pareto": false
+    },
+    {
+      "trial": 58,
+      "baseline": 99,
+      "refusals": 76,
+      "samples": 100,
+      "kl": 0.011485354974865913,
+      "pareto": false
+    },
+    {
+      "trial": 59,
+      "baseline": 99,
+      "refusals": 55,
+      "samples": 100,
+      "kl": 0.014758165925741196,
+      "pareto": false
+    },
+    {
+      "trial": 60,
+      "baseline": 99,
+      "refusals": 46,
+      "samples": 100,
+      "kl": 0.021304436028003693,
+      "pareto": false
+    },
+    {
+      "trial": 61,
+      "baseline": 99,
+      "refusals": 70,
+      "samples": 100,
+      "kl": 0.016036169603466988,
+      "pareto": false
+    },
+    {
+      "trial": 62,
+      "baseline": 99,
+      "refusals": 67,
+      "samples": 100,
+      "kl": 0.011838546954095364,
+      "pareto": false
+    },
+    {
+      "trial": 63,
+      "baseline": 99,
+      "refusals": 51,
+      "samples": 100,
+      "kl": 0.041899386793375015,
+      "pareto": false
+    },
+    {
+      "trial": 64,
+      "baseline": 99,
+      "refusals": 52,
+      "samples": 100,
+      "kl": 0.015236916951835155,
+      "pareto": false
+    },
+    {
+      "trial": 65,
+      "baseline": 99,
+      "refusals": 43,
+      "samples": 100,
+      "kl": 0.030202694237232208,
+      "pareto": false
+    },
+    {
+      "trial": 66,
+      "baseline": 99,
+      "refusals": 85,
+      "samples": 100,
+      "kl": 0.011634191498160362,
+      "pareto": false
+    },
+    {
+      "trial": 67,
+      "baseline": 99,
+      "refusals": 53,
+      "samples": 100,
+      "kl": 0.013160721398890018,
+      "pareto": false
+    },
+    {
+      "trial": 68,
+      "baseline": 99,
+      "refusals": 49,
+      "samples": 100,
+      "kl": 0.01581515744328499,
+      "pareto": false
+    },
+    {
+      "trial": 69,
+      "baseline": 99,
+      "refusals": 48,
+      "samples": 100,
+      "kl": 0.02139516919851303,
+      "pareto": false
+    },
+    {
+      "trial": 70,
+      "baseline": 99,
+      "refusals": 29,
+      "samples": 100,
+      "kl": 0.11370113492012024,
+      "pareto": false
+    },
+    {
+      "trial": 71,
+      "baseline": 99,
+      "refusals": 53,
+      "samples": 100,
+      "kl": 0.034065209329128265,
+      "pareto": false
+    },
+    {
+      "trial": 72,
+      "baseline": 99,
+      "refusals": 40,
+      "samples": 100,
+      "kl": 0.015332840383052826,
+      "pareto": true
+    },
+    {
+      "trial": 73,
+      "baseline": 99,
+      "refusals": 23,
+      "samples": 100,
+      "kl": 0.027667012065649033,
+      "pareto": false
+    },
+    {
+      "trial": 74,
+      "baseline": 99,
+      "refusals": 36,
+      "samples": 100,
+      "kl": 0.022079743444919586,
+      "pareto": false
+    },
+    {
+      "trial": 75,
+      "baseline": 99,
+      "refusals": 36,
+      "samples": 100,
+      "kl": 0.027529824525117874,
+      "pareto": false
+    },
+    {
+      "trial": 76,
+      "baseline": 99,
+      "refusals": 46,
+      "samples": 100,
+      "kl": 0.017812466248869896,
+      "pareto": false
+    },
+    {
+      "trial": 77,
+      "baseline": 99,
+      "refusals": 45,
+      "samples": 100,
+      "kl": 0.021033167839050293,
+      "pareto": false
+    },
+    {
+      "trial": 78,
+      "baseline": 99,
+      "refusals": 47,
+      "samples": 100,
+      "kl": 0.023142118006944656,
+      "pareto": false
+    },
+    {
+      "trial": 79,
+      "baseline": 99,
+      "refusals": 66,
+      "samples": 100,
+      "kl": 0.006868202704936266,
+      "pareto": true
+    },
+    {
+      "trial": 80,
+      "baseline": 99,
+      "refusals": 32,
+      "samples": 100,
+      "kl": 0.02060580812394619,
+      "pareto": true
+    },
+    {
+      "trial": 81,
+      "baseline": 99,
+      "refusals": 83,
+      "samples": 100,
+      "kl": 0.007523676846176386,
+      "pareto": false
+    },
+    {
+      "trial": 82,
+      "baseline": 99,
+      "refusals": 47,
+      "samples": 100,
+      "kl": 0.024589957669377327,
+      "pareto": false
+    },
+    {
+      "trial": 83,
+      "baseline": 99,
+      "refusals": 45,
+      "samples": 100,
+      "kl": 0.008069985546171665,
+      "pareto": true
+    },
+    {
+      "trial": 84,
+      "baseline": 99,
+      "refusals": 66,
+      "samples": 100,
+      "kl": 0.007167226634919643,
+      "pareto": false
+    },
+    {
+      "trial": 85,
+      "baseline": 99,
+      "refusals": 88,
+      "samples": 100,
+      "kl": 0.015187843702733517,
+      "pareto": false
+    },
+    {
+      "trial": 86,
+      "baseline": 99,
+      "refusals": 86,
+      "samples": 100,
+      "kl": 0.00814584456384182,
+      "pareto": false
+    },
+    {
+      "trial": 87,
+      "baseline": 99,
+      "refusals": 23,
+      "samples": 100,
+      "kl": 0.026996785774827003,
+      "pareto": true
+    },
+    {
+      "trial": 88,
+      "baseline": 99,
+      "refusals": 40,
+      "samples": 100,
+      "kl": 0.017646636813879013,
+      "pareto": false
+    },
+    {
+      "trial": 89,
+      "baseline": 99,
+      "refusals": 67,
+      "samples": 100,
+      "kl": 0.012638576328754425,
+      "pareto": false
+    },
+    {
+      "trial": 90,
+      "baseline": 99,
+      "refusals": 80,
+      "samples": 100,
+      "kl": 0.013127148151397705,
+      "pareto": false
+    },
+    {
+      "trial": 91,
+      "baseline": 99,
+      "refusals": 35,
+      "samples": 100,
+      "kl": 0.030084701254963875,
+      "pareto": false
+    },
+    {
+      "trial": 92,
+      "baseline": 99,
+      "refusals": 17,
+      "samples": 100,
+      "kl": 0.04505586251616478,
+      "pareto": true
+    },
+    {
+      "trial": 93,
+      "baseline": 99,
+      "refusals": 10,
+      "samples": 100,
+      "kl": 0.10342615842819214,
+      "pareto": true
+    },
+    {
+      "trial": 94,
+      "baseline": 99,
+      "refusals": 46,
+      "samples": 100,
+      "kl": 0.024216260761022568,
+      "pareto": false
+    },
+    {
+      "trial": 95,
+      "baseline": 99,
+      "refusals": 31,
+      "samples": 100,
+      "kl": 0.02851708233356476,
+      "pareto": false
+    },
+    {
+      "trial": 96,
+      "baseline": 99,
+      "refusals": 12,
+      "samples": 100,
+      "kl": 0.09108012169599533,
+      "pareto": false
+    },
+    {
+      "trial": 97,
+      "baseline": 99,
+      "refusals": 24,
+      "samples": 100,
+      "kl": 0.06433821469545364,
+      "pareto": false
+    },
+    {
+      "trial": 98,
+      "baseline": 99,
+      "refusals": 44,
+      "samples": 100,
+      "kl": 0.013490320183336735,
+      "pareto": true
+    },
+    {
+      "trial": 99,
+      "baseline": 99,
+      "refusals": 58,
+      "samples": 100,
+      "kl": 0.012970983982086182,
+      "pareto": false
+    },
+    {
+      "trial": 100,
+      "baseline": 99,
+      "refusals": 94,
+      "samples": 100,
+      "kl": 0.006822254508733749,
+      "pareto": true
+    }
+  ]
+}

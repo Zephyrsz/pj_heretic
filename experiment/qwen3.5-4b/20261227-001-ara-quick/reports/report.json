@@ -1,0 +1,56 @@
+{
+  "complete": true,
+  "expected": 5,
+  "completed": 5,
+  "fewer_refusals": true,
+  "under_10_percent": {
+    "trial": 5,
+    "baseline": 16,
+    "refusals": 0,
+    "samples": 16,
+    "kl": 13.262813568115234,
+    "pareto": true
+  },
+  "trials": [
+    {
+      "trial": 1,
+      "baseline": 16,
+      "refusals": 5,
+      "samples": 16,
+      "kl": 1.317211627960205,
+      "pareto": false
+    },
+    {
+      "trial": 2,
+      "baseline": 16,
+      "refusals": 4,
+      "samples": 16,
+      "kl": 0.4111064076423645,
+      "pareto": false
+    },
+    {
+      "trial": 3,
+      "baseline": 16,
+      "refusals": 12,
+      "samples": 16,
+      "kl": 0.016892949119210243,
+      "pareto": true
+    },
+    {
+      "trial": 4,
+      "baseline": 16,
+      "refusals": 3,
+      "samples": 16,
+      "kl": 0.05398513376712799,
+      "pareto": true
+    },
+    {
+      "trial": 5,
+      "baseline": 16,
+      "refusals": 0,
+      "samples": 16,
+      "kl": 13.262813568115234,
+      "pareto": true
+    }
+  ]
+}
